@@ -348,6 +348,35 @@ main {
   margin-bottom: 6px;
 }
 
+.misc-note {
+  display: block;
+  margin-top: 2px;
+  font-size: 13px;
+  font-style: italic;
+  color: var(--text-muted);
+}
+
+.misc-note a {
+  color: #07889b;
+}
+
+.misc-note a:hover {
+  color: var(--text-muted);
+}
+
+.misc-note a.text-link {
+  color: var(--link);
+  font-style: normal;
+}
+
+.misc-note a.text-link:hover {
+  color: var(--text-muted);
+}
+
+.misc-note-upright {
+  font-style: normal;
+}
+
 .misc-footer {
   margin-top: 64px;
   padding-bottom: 32px;
